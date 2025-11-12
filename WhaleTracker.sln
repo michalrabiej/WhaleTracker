@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhaleTracker", "WhaleTracker\WhaleTracker.csproj", "{E05E06DD-DFEB-4F97-8C24-974DB9CC6BFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhaleTracker.Infrastructure", " WhaleTracker.Infrastructure\WhaleTracker.Infrastructure.csproj", "{0DBAEB37-39CB-4CBA-A4CD-AEF00A1CEFB7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhaleTracker.Application", "WhaleTracker.Application\WhaleTracker.Application.csproj", "{1BDB9153-0AF1-4C1F-A577-1815C17A8A56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhaleTracker.Domain", "WhaleTracker.Domain\WhaleTracker.Domain.csproj", "{1FF04A22-EFC1-4304-AF0A-8A07F169F8B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E05E06DD-DFEB-4F97-8C24-974DB9CC6BFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E05E06DD-DFEB-4F97-8C24-974DB9CC6BFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E05E06DD-DFEB-4F97-8C24-974DB9CC6BFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E05E06DD-DFEB-4F97-8C24-974DB9CC6BFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0DBAEB37-39CB-4CBA-A4CD-AEF00A1CEFB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0DBAEB37-39CB-4CBA-A4CD-AEF00A1CEFB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0DBAEB37-39CB-4CBA-A4CD-AEF00A1CEFB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0DBAEB37-39CB-4CBA-A4CD-AEF00A1CEFB7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BDB9153-0AF1-4C1F-A577-1815C17A8A56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BDB9153-0AF1-4C1F-A577-1815C17A8A56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BDB9153-0AF1-4C1F-A577-1815C17A8A56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BDB9153-0AF1-4C1F-A577-1815C17A8A56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1FF04A22-EFC1-4304-AF0A-8A07F169F8B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FF04A22-EFC1-4304-AF0A-8A07F169F8B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FF04A22-EFC1-4304-AF0A-8A07F169F8B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FF04A22-EFC1-4304-AF0A-8A07F169F8B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
