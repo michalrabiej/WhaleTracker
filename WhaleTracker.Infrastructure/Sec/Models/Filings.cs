@@ -1,6 +1,6 @@
 namespace WhaleTracker.Infrastructure.Sec.Models;
 
-internal class SecSubmissionsResponse
+public class Filings
 {
     public RecentFilings? Recent { get; set; }
 }

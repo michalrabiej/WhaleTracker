@@ -19,7 +19,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\ WhaleTracker.Infrastructure\WhaleTracker.Infrastructure.csproj" />
+      <ProjectReference Include="..\WhaleTracker.Infrastructure\WhaleTracker.Infrastructure.csproj" />
       <ProjectReference Include="..\WhaleTracker.Application\WhaleTracker.Application.csproj" />
       <ProjectReference Include="..\WhaleTracker.Domain\WhaleTracker.Domain.csproj" />
     </ItemGroup>

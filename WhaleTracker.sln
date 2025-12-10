@@ -2,7 +2,7 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhaleTracker", "WhaleTracker\WhaleTracker.csproj", "{E05E06DD-DFEB-4F97-8C24-974DB9CC6BFC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhaleTracker.Infrastructure", " WhaleTracker.Infrastructure\WhaleTracker.Infrastructure.csproj", "{0DBAEB37-39CB-4CBA-A4CD-AEF00A1CEFB7}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhaleTracker.Infrastructure", "WhaleTracker.Infrastructure\WhaleTracker.Infrastructure.csproj", "{0DBAEB37-39CB-4CBA-A4CD-AEF00A1CEFB7}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhaleTracker.Application", "WhaleTracker.Application\WhaleTracker.Application.csproj", "{1BDB9153-0AF1-4C1F-A577-1815C17A8A56}"
 EndProject

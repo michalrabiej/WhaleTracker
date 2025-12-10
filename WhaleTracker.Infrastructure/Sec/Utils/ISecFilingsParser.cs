@@ -4,5 +4,5 @@ using Models;
 
 public interface ISecFilingsParser
 {
-    List<Form4Filing> ParseRecentForm4Filings(string json, string cik, int daysBack = 7);   
+    List<Form4Filing> ParseRecentForm4Filings(string json, string cik, int daysBack = 30);   
 }

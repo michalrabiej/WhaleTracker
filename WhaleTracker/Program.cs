@@ -9,6 +9,10 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddControllers();
 
+builder.Logging.ClearProviders();
+builder.Logging.AddConsole();
+builder.Logging.AddDebug();
+
 builder.Services.AddApplicationConfiguration();
 builder.Services.AddInfrastructure(builder.Configuration);
 
@@ -27,6 +31,8 @@ app.UseHangfireDashboard("/hangfire", new DashboardOptions
 {
     DashboardTitle = "Whale Tracker - Background Jobs"
 });
+
+app.MapControllers();
 
 RecurringJob.AddOrUpdate<MonitoringBackgroundJob>(
     "monitor-institutions",

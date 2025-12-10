@@ -39,7 +39,7 @@ public static class ServiceCollectionExtensions
             .ConfigureHttpClient(client =>
             {
                 client.DefaultRequestHeaders.Add("User-Agent",
-                    "WhaleTracker/1.0; example@gmail.com");
+                    "WhaleTracker contact@example.com");
                 client.DefaultRequestHeaders.Add("Accept", "application/json");
             });
 
